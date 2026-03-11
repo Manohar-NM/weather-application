@@ -1,0 +1,21 @@
+.icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1em;
+    height: 1em;
+    font-style: normal;
+}
+
+.icon::before {
+    display: inline-block;
+}
+
+.icon-sun::before { content: "☀"; }
+.icon-cloud::before { content: "☁"; }
+.icon-rain::before { content: "🌧"; }
+.icon-storm::before { content: "⛈"; }
+.icon-snow::before { content: "❄"; }
+.icon-mist::before { content: "🌫"; }
+.icon-night::before { content: "☾"; }
+.icon-wind::before { content: "🌀"; }

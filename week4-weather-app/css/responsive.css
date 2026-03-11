@@ -1,0 +1,62 @@
+@media (max-width: 1080px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .control-panel {
+        order: 2;
+    }
+
+    .weather-panel {
+        order: 1;
+    }
+}
+
+@media (max-width: 840px) {
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero-actions {
+        align-items: flex-start;
+    }
+
+    .current-overview {
+        grid-template-columns: 1fr;
+    }
+
+    .forecast-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .app-shell {
+        width: min(100% - 20px, 100%);
+        padding-top: 16px;
+    }
+
+    .hero,
+    .control-panel,
+    .weather-card,
+    .forecast-section {
+        padding: 18px;
+        border-radius: 22px;
+    }
+
+    .search-row {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .forecast-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .temperature-band {
+        align-items: flex-start;
+    }
+}
